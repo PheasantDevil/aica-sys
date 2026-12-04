@@ -1,12 +1,26 @@
 {
-  "date": "2026-12-02T22:22:14.182998",
+  "date": "2026-12-04T01:43:39.376265",
   "top_trends": [
     [
-      "your",
+      "show",
       {
         "score": 100,
         "count": 5,
         "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "into",
+      {
+        "score": 90,
+        "count": 3,
+        "sources": [
+          "hacker_news",
           "tech_crunch",
           "dev_to"
         ],
@@ -20,73 +34,21 @@
         "score": 80,
         "count": 4,
         "sources": [
-          "dev_to",
-          "hacker_news"
+          "hacker_news",
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "built",
-      {
-        "score": 80,
-        "count": 4,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "show",
+      "agent",
       {
         "score": 60,
         "count": 3,
         "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "trust",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "make",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "software",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
+          "hacker_news",
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -95,37 +57,75 @@
     [
       "nvidia",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
         "sources": [
-          "tech_crunch",
-          "hacker_news"
+          "hacker_news",
+          "tech_crunch"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "help",
+      "your",
       {
         "score": 40,
-        "count": 2,
+        "count": 4,
         "sources": [
-          "tech_crunch",
-          "hacker_news"
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "monthly",
+      "everyone",
       {
         "score": 40,
         "count": 2,
         "sources": [
-          "dev_to",
-          "hacker_news"
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "most",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "hacker_news",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "that",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "hacker_news",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "this",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "hacker_news",
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -134,43 +134,31 @@
   ],
   "rising_trends": [
     {
-      "keyword": "built",
-      "score": 80,
-      "growth_rate": "+400.0%",
+      "keyword": "show",
+      "score": 100,
+      "growth_rate": "+150.0%",
       "is_new": false
     },
     {
-      "keyword": "trust",
-      "score": 60,
+      "keyword": "into",
+      "score": 90,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "make",
+      "keyword": "everyone",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "software",
+      "keyword": "most",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "nvidia",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "help",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "monthly",
+      "keyword": "that",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
@@ -182,23 +170,36 @@
       "is_new": true
     },
     {
-      "keyword": "after",
+      "keyword": "hitting",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "still",
+      "keyword": "look",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "just",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "turned",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "Web": 3,
+    "AI": 14,
+    "Mobile": 1,
+    "Web": 1,
     "DevOps": 1,
-    "AI": 15,
-    "Mobile": 1
+    "Security": 1
   },
-  "total_sources": 59
+  "total_sources": 60
 }
