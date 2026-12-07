@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04T01:43:39.376265",
+  "date": "2026-12-07T09:25:10.623553",
   "top_trends": [
     [
-      "show",
+      "your",
       {
-        "score": 100,
-        "count": 5,
+        "score": 140,
+        "count": 7,
         "sources": [
           "hacker_news",
           "dev_to"
@@ -15,13 +15,13 @@
       }
     ],
     [
-      "into",
+      "startup",
       {
         "score": 90,
         "count": 3,
         "sources": [
-          "hacker_news",
           "tech_crunch",
+          "hacker_news",
           "dev_to"
         ],
         "related_keywords": [],
@@ -29,10 +29,76 @@
       }
     ],
     [
-      "what",
+      "from",
+      {
+        "score": 90,
+        "count": 3,
+        "sources": [
+          "tech_crunch",
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "that",
       {
         "score": 80,
         "count": 4,
+        "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "using",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "never",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "still",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "code",
+      {
+        "score": 60,
+        "count": 3,
         "sources": [
           "hacker_news",
           "dev_to"
@@ -55,74 +121,10 @@
       }
     ],
     [
-      "nvidia",
+      "2026",
       {
         "score": 60,
         "count": 3,
-        "sources": [
-          "hacker_news",
-          "tech_crunch"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "your",
-      {
-        "score": 40,
-        "count": 4,
-        "sources": [
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "everyone",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "most",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "tech_crunch"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "that",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "tech_crunch"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "this",
-      {
-        "score": 40,
-        "count": 2,
         "sources": [
           "hacker_news",
           "dev_to"
@@ -134,72 +136,69 @@
   ],
   "rising_trends": [
     {
-      "keyword": "show",
-      "score": 100,
-      "growth_rate": "+150.0%",
+      "keyword": "your",
+      "score": 140,
+      "growth_rate": "+133.3%",
       "is_new": false
     },
     {
-      "keyword": "into",
+      "keyword": "startup",
       "score": 90,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "everyone",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "most",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
+      "growth_rate": "+650.0%",
+      "is_new": false
     },
     {
       "keyword": "that",
+      "score": 80,
+      "growth_rate": "+100.0%",
+      "is_new": false
+    },
+    {
+      "keyword": "using",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "never",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "still",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "pangram",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "this",
+      "keyword": "should",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "hitting",
+      "keyword": "year",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "look",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "just",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "turned",
+      "keyword": "longer",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "AI": 14,
-    "Mobile": 1,
-    "Web": 1,
-    "DevOps": 1,
-    "Security": 1
+    "DevOps": 2,
+    "AI": 20
   },
   "total_sources": 60
 }
