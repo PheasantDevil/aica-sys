@@ -1,14 +1,67 @@
 {
-  "date": "2026-12-09T12:19:26.197792",
+  "date": "2026-12-10T15:01:08.122213",
   "top_trends": [
     [
-      "agents",
+      "with",
+      {
+        "score": 150,
+        "count": 5,
+        "sources": [
+          "hacker_news",
+          "dev_to",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "from",
+      {
+        "score": 120,
+        "count": 4,
+        "sources": [
+          "hacker_news",
+          "dev_to",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "code",
       {
         "score": 80,
         "count": 4,
         "sources": [
-          "tech_crunch",
+          "hacker_news",
           "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "your",
+      {
+        "score": 60,
+        "count": 6,
+        "sources": [
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "what",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "dev_to",
+          "tech_crunch"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -20,20 +73,33 @@
         "score": 60,
         "count": 3,
         "sources": [
-          "tech_crunch",
-          "dev_to"
+          "dev_to",
+          "tech_crunch"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "that",
+      "more",
       {
         "score": 60,
         "count": 3,
         "sources": [
-          "tech_crunch",
+          "dev_to",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "google",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "hacker_news",
           "dev_to"
         ],
         "related_keywords": [],
@@ -41,11 +107,12 @@
       }
     ],
     [
-      "your",
+      "every",
       {
-        "score": 50,
-        "count": 5,
+        "score": 40,
+        "count": 2,
         "sources": [
+          "hacker_news",
           "dev_to"
         ],
         "related_keywords": [],
@@ -53,77 +120,12 @@
       }
     ],
     [
-      "research",
+      "into",
       {
         "score": 40,
         "count": 2,
         "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "from",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "found",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "fusion",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "control",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "just",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
+          "hacker_news",
           "dev_to"
         ],
         "related_keywords": [],
@@ -133,65 +135,72 @@
   ],
   "rising_trends": [
     {
-      "keyword": "agents",
-      "score": 80,
-      "growth_rate": "+400.0%",
+      "keyword": "with",
+      "score": 150,
+      "growth_rate": "+837.5%",
       "is_new": false
     },
     {
       "keyword": "your",
-      "score": 50,
-      "growth_rate": "+100.0%",
+      "score": 60,
+      "growth_rate": "+275.0%",
       "is_new": false
     },
     {
-      "keyword": "research",
+      "keyword": "more",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "google",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "found",
-      "score": 40,
-      "growth_rate": "+566.7%",
-      "is_new": false
-    },
-    {
-      "keyword": "fusion",
+      "keyword": "every",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "control",
+      "keyword": "foundation",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "just",
+      "keyword": "after",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "heat",
+      "keyword": "less",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "place",
+      "keyword": "features",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "coding",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "AI": 22,
-    "DevOps": 2,
+    "Mobile": 1,
+    "AI": 20,
+    "Database": 1,
     "Security": 3,
-    "Web": 1
+    "DevOps": 3
   },
   "total_sources": 60
 }
