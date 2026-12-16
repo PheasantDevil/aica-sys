@@ -1,14 +1,27 @@
 {
-  "date": "2026-12-15T19:59:34.479435",
+  "date": "2026-12-16T12:03:28.049416",
   "top_trends": [
     [
       "your",
       {
-        "score": 100,
-        "count": 5,
+        "score": 220,
+        "count": 11,
         "sources": [
-          "hacker_news",
-          "dev_to"
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "show",
+      {
+        "score": 140,
+        "count": 7,
+        "sources": [
+          "dev_to",
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -16,6 +29,58 @@
     ],
     [
       "after",
+      {
+        "score": 120,
+        "count": 6,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "browser",
+      {
+        "score": 80,
+        "count": 4,
+        "sources": [
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "testing",
+      {
+        "score": 80,
+        "count": 4,
+        "sources": [
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "with",
+      {
+        "score": 80,
+        "count": 4,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "apple",
       {
         "score": 60,
         "count": 3,
@@ -28,90 +93,12 @@
       }
     ],
     [
-      "apple",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
       "stop",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
         "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "show",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "browser",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "windows",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "testing",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "hacker_news",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "with",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
+          "dev_to",
           "hacker_news"
         ],
         "related_keywords": [],
@@ -119,13 +106,26 @@
       }
     ],
     [
-      "delivery",
+      "technical",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
         "sources": [
-          "tech_crunch",
+          "dev_to",
           "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "safety",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "dev_to",
+          "tech_crunch"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -135,72 +135,72 @@
   "rising_trends": [
     {
       "keyword": "your",
-      "score": 100,
-      "growth_rate": "+300.0%",
+      "score": 220,
+      "growth_rate": "+511.1%",
+      "is_new": false
+    },
+    {
+      "keyword": "show",
+      "score": 140,
+      "growth_rate": "+250.0%",
       "is_new": false
     },
     {
       "keyword": "after",
-      "score": 60,
-      "growth_rate": "+566.7%",
+      "score": 120,
+      "growth_rate": "+100.0%",
       "is_new": false
     },
     {
-      "keyword": "apple",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "stop",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
       "keyword": "browser",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "windows",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
+      "score": 80,
+      "growth_rate": "+100.0%",
+      "is_new": false
     },
     {
       "keyword": "testing",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
+      "score": 80,
+      "growth_rate": "+100.0%",
+      "is_new": false
     },
     {
-      "keyword": "delivery",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
+      "keyword": "with",
+      "score": 80,
+      "growth_rate": "+166.7%",
+      "is_new": false
     },
     {
       "keyword": "technical",
-      "score": 40,
+      "score": 60,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "being",
-      "score": 40,
+      "keyword": "safety",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "have",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "want",
+      "score": 60,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "Mobile": 1,
-    "AI": 14,
-    "DevOps": 2,
-    "Web": 1,
+    "Mobile": 3,
+    "AI": 28,
+    "DevOps": 6,
+    "Web": 2,
     "Database": 1,
-    "Security": 1
+    "Security": 3
   },
-  "total_sources": 60
+  "total_sources": 120
 }
