@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-18T06:12:33.171816",
+  "date": "2026-12-21T06:50:53.499147",
   "top_trends": [
     [
-      "show",
+      "with",
+      {
+        "score": 150,
+        "count": 5,
+        "sources": [
+          "dev_to",
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "anthropic",
+      {
+        "score": 100,
+        "count": 5,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "from",
+      {
+        "score": 80,
+        "count": 4,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "what",
       {
         "score": 80,
         "count": 4,
@@ -17,8 +57,8 @@
     [
       "your",
       {
-        "score": 80,
-        "count": 4,
+        "score": 60,
+        "count": 3,
         "sources": [
           "dev_to",
           "hacker_news"
@@ -28,12 +68,12 @@
       }
     ],
     [
-      "google",
+      "year",
       {
         "score": 60,
         "count": 3,
         "sources": [
-          "tech_crunch",
+          "dev_to",
           "hacker_news"
         ],
         "related_keywords": [],
@@ -41,46 +81,7 @@
       }
     ],
     [
-      "after",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "will",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "dev_to",
-          "tech_crunch"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "with",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "dev_to",
-          "tech_crunch"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "security",
+      "guardrails",
       {
         "score": 40,
         "count": 2,
@@ -93,38 +94,39 @@
       }
     ],
     [
-      "about",
+      "more",
       {
         "score": 40,
         "count": 2,
         "sources": [
           "dev_to",
-          "tech_crunch"
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "into",
+      "browser",
       {
         "score": 40,
         "count": 2,
         "sources": [
           "dev_to",
-          "tech_crunch"
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "third",
+      "being",
       {
-        "score": 20,
+        "score": 40,
         "count": 2,
         "sources": [
-          "dev_to"
+          "dev_to",
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -133,54 +135,70 @@
   ],
   "rising_trends": [
     {
-      "keyword": "show",
-      "score": 80,
-      "growth_rate": "+100.0%",
+      "keyword": "with",
+      "score": 150,
+      "growth_rate": "+316.7%",
       "is_new": false
     },
     {
-      "keyword": "your",
-      "score": 80,
-      "growth_rate": "+122.2%",
+      "keyword": "anthropic",
+      "score": 100,
+      "growth_rate": "+185.7%",
       "is_new": false
     },
     {
-      "keyword": "will",
+      "keyword": "from",
+      "score": 80,
+      "growth_rate": "+788.9%",
+      "is_new": false
+    },
+    {
+      "keyword": "what",
+      "score": 80,
+      "growth_rate": "+400.0%",
+      "is_new": false
+    },
+    {
+      "keyword": "year",
       "score": 60,
-      "growth_rate": "+566.7%",
-      "is_new": false
-    },
-    {
-      "keyword": "security",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "about",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "into",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "tech",
-      "score": 20,
       "growth_rate": "+233.3%",
       "is_new": false
+    },
+    {
+      "keyword": "guardrails",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "more",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "being",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "developer",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "github",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
     }
   ],
   "categories": {
-    "AI": 6,
-    "Security": 3,
-    "Web": 2,
+    "AI": 15,
     "DevOps": 4,
-    "Mobile": 2
+    "Web": 2
   },
-  "total_sources": 59
+  "total_sources": 60
 }
