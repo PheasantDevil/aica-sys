@@ -1,14 +1,26 @@
 {
-  "date": "2026-12-21T06:50:53.499147",
+  "date": "2026-12-22T07:17:19.926486",
   "top_trends": [
     [
-      "with",
+      "your",
       {
-        "score": 150,
+        "score": 100,
         "count": 5,
         "sources": [
           "dev_to",
-          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "show",
+      {
+        "score": 100,
+        "count": 5,
+        "sources": [
+          "dev_to",
           "hacker_news"
         ],
         "related_keywords": [],
@@ -18,8 +30,8 @@
     [
       "anthropic",
       {
-        "score": 100,
-        "count": 5,
+        "score": 80,
+        "count": 4,
         "sources": [
           "tech_crunch",
           "hacker_news"
@@ -29,7 +41,7 @@
       }
     ],
     [
-      "from",
+      "opus",
       {
         "score": 80,
         "count": 4,
@@ -42,49 +54,10 @@
       }
     ],
     [
-      "what",
+      "google",
       {
         "score": 80,
         "count": 4,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "your",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "year",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "guardrails",
-      {
-        "score": 40,
-        "count": 2,
         "sources": [
           "tech_crunch",
           "hacker_news"
@@ -94,10 +67,23 @@
       }
     ],
     [
-      "more",
+      "sonnet",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "agent",
+      {
+        "score": 60,
+        "count": 3,
         "sources": [
           "dev_to",
           "hacker_news"
@@ -107,12 +93,12 @@
       }
     ],
     [
-      "browser",
+      "openai",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
         "sources": [
-          "dev_to",
+          "tech_crunch",
           "hacker_news"
         ],
         "related_keywords": [],
@@ -120,7 +106,20 @@
       }
     ],
     [
-      "being",
+      "with",
+      {
+        "score": 60,
+        "count": 3,
+        "sources": [
+          "dev_to",
+          "tech_crunch"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "will",
       {
         "score": 40,
         "count": 2,
@@ -135,70 +134,72 @@
   ],
   "rising_trends": [
     {
-      "keyword": "with",
-      "score": 150,
-      "growth_rate": "+316.7%",
-      "is_new": false
-    },
-    {
-      "keyword": "anthropic",
+      "keyword": "show",
       "score": 100,
-      "growth_rate": "+185.7%",
+      "growth_rate": "+150.0%",
       "is_new": false
     },
     {
-      "keyword": "from",
+      "keyword": "opus",
       "score": 80,
-      "growth_rate": "+788.9%",
+      "growth_rate": "+300.0%",
       "is_new": false
     },
     {
-      "keyword": "what",
-      "score": 80,
-      "growth_rate": "+400.0%",
-      "is_new": false
-    },
-    {
-      "keyword": "year",
+      "keyword": "sonnet",
       "score": 60,
-      "growth_rate": "+233.3%",
-      "is_new": false
+      "growth_rate": "NEW",
+      "is_new": true
     },
     {
-      "keyword": "guardrails",
+      "keyword": "agent",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "openai",
+      "score": 60,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "when",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "more",
+      "keyword": "skills",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "being",
+      "keyword": "frontier",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "developer",
+      "keyword": "model",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "github",
+      "keyword": "this",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "AI": 15,
+    "AI": 17,
+    "Mobile": 1,
     "DevOps": 4,
-    "Web": 2
+    "Web": 1,
+    "Security": 2
   },
   "total_sources": 60
 }
