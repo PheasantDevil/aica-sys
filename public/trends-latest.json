@@ -1,9 +1,23 @@
 {
-  "date": "2026-12-22T07:17:19.926486",
+  "date": "2026-12-23T06:52:45.166205",
   "top_trends": [
     [
       "your",
       {
+        "score": 180,
+        "count": 6,
+        "sources": [
+          "tech_crunch",
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "what",
+      {
         "score": 100,
         "count": 5,
         "sources": [
@@ -15,10 +29,36 @@
       }
     ],
     [
-      "show",
+      "starship",
       {
-        "score": 100,
-        "count": 5,
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "brings",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "open",
+      {
+        "score": 40,
+        "count": 2,
         "sources": [
           "dev_to",
           "hacker_news"
@@ -28,62 +68,10 @@
       }
     ],
     [
-      "anthropic",
+      "language",
       {
-        "score": 80,
-        "count": 4,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "opus",
-      {
-        "score": 80,
-        "count": 4,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "google",
-      {
-        "score": 80,
-        "count": 4,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "sonnet",
-      {
-        "score": 60,
-        "count": 3,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "agent",
-      {
-        "score": 60,
-        "count": 3,
+        "score": 40,
+        "count": 2,
         "sources": [
           "dev_to",
           "hacker_news"
@@ -93,10 +81,23 @@
       }
     ],
     [
-      "openai",
+      "built",
       {
-        "score": 60,
-        "count": 3,
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "have",
+      {
+        "score": 40,
+        "count": 2,
         "sources": [
           "tech_crunch",
           "hacker_news"
@@ -106,20 +107,20 @@
       }
     ],
     [
-      "with",
+      "anthropic's",
       {
-        "score": 60,
-        "count": 3,
+        "score": 40,
+        "count": 2,
         "sources": [
           "dev_to",
-          "tech_crunch"
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "will",
+      "source",
       {
         "score": 40,
         "count": 2,
@@ -134,72 +135,66 @@
   ],
   "rising_trends": [
     {
-      "keyword": "show",
-      "score": 100,
-      "growth_rate": "+150.0%",
+      "keyword": "starship",
+      "score": 40,
+      "growth_rate": "+900.0%",
       "is_new": false
     },
     {
-      "keyword": "opus",
-      "score": 80,
-      "growth_rate": "+300.0%",
+      "keyword": "brings",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "open",
+      "score": 40,
+      "growth_rate": "+566.7%",
       "is_new": false
     },
     {
-      "keyword": "sonnet",
-      "score": 60,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "agent",
-      "score": 60,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "openai",
-      "score": 60,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "when",
+      "keyword": "language",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "skills",
+      "keyword": "built",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "frontier",
+      "keyword": "have",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "model",
+      "keyword": "anthropic's",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "this",
+      "keyword": "source",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "labs",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     }
   ],
   "categories": {
-    "AI": 17,
-    "Mobile": 1,
+    "AI": 11,
     "DevOps": 4,
-    "Web": 1,
-    "Security": 2
+    "Web": 5,
+    "Mobile": 1,
+    "Security": 1
   },
   "total_sources": 60
 }
