@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-23T06:52:45.166205",
+  "date": "2026-12-24T07:00:46.891651",
   "top_trends": [
     [
-      "your",
+      "with",
       {
-        "score": 180,
+        "score": 120,
         "count": 6,
         "sources": [
-          "tech_crunch",
           "dev_to",
           "hacker_news"
         ],
@@ -29,7 +28,33 @@
       }
     ],
     [
-      "starship",
+      "show",
+      {
+        "score": 90,
+        "count": 3,
+        "sources": [
+          "tech_crunch",
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "your",
+      {
+        "score": 40,
+        "count": 4,
+        "sources": [
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "their",
       {
         "score": 40,
         "count": 2,
@@ -42,7 +67,20 @@
       }
     ],
     [
-      "brings",
+      "into",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "dev_to",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "does",
       {
         "score": 40,
         "count": 2,
@@ -55,7 +93,7 @@
       }
     ],
     [
-      "open",
+      "agent",
       {
         "score": 40,
         "count": 2,
@@ -68,7 +106,7 @@
       }
     ],
     [
-      "language",
+      "instead",
       {
         "score": 40,
         "count": 2,
@@ -81,52 +119,13 @@
       }
     ],
     [
-      "built",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "have",
+      "attention",
       {
         "score": 40,
         "count": 2,
         "sources": [
           "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "anthropic's",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "dev_to",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "source",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "dev_to",
-          "hacker_news"
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -135,65 +134,46 @@
   ],
   "rising_trends": [
     {
-      "keyword": "starship",
-      "score": 40,
-      "growth_rate": "+900.0%",
+      "keyword": "with",
+      "score": 120,
+      "growth_rate": "+100.0%",
       "is_new": false
     },
     {
-      "keyword": "brings",
+      "keyword": "their",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "open",
+      "keyword": "does",
       "score": 40,
-      "growth_rate": "+566.7%",
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "instead",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "attention",
+      "score": 40,
+      "growth_rate": "NEW",
+      "is_new": true
+    },
+    {
+      "keyword": "model",
+      "score": 20,
+      "growth_rate": "+233.3%",
       "is_new": false
-    },
-    {
-      "keyword": "language",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "built",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "have",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "anthropic's",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "source",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "labs",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
     }
   ],
   "categories": {
-    "AI": 11,
-    "DevOps": 4,
-    "Web": 5,
-    "Mobile": 1,
+    "AI": 16,
+    "DevOps": 3,
+    "Web": 2,
     "Security": 1
   },
   "total_sources": 60
