@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-31T07:40:14.031400",
+  "date": "2027-01-01T07:51:37.612873",
   "top_trends": [
     [
-      "your",
+      "into",
       {
-        "score": 180,
-        "count": 6,
+        "score": 60,
+        "count": 3,
         "sources": [
           "tech_crunch",
-          "hacker_news",
-          "dev_to"
+          "hacker_news"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "made",
+      "2026",
       {
         "score": 60,
         "count": 3,
@@ -29,20 +28,20 @@
       }
     ],
     [
-      "than",
+      "that",
       {
-        "score": 40,
-        "count": 2,
+        "score": 60,
+        "count": 3,
         "sources": [
           "tech_crunch",
-          "hacker_news"
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
       }
     ],
     [
-      "agent",
+      "show",
       {
         "score": 40,
         "count": 2,
@@ -55,39 +54,52 @@
       }
     ],
     [
+      "with",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "open",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "hacker_news",
+          "dev_to"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
+      "before",
+      {
+        "score": 40,
+        "count": 2,
+        "sources": [
+          "tech_crunch",
+          "hacker_news"
+        ],
+        "related_keywords": [],
+        "related_topics": []
+      }
+    ],
+    [
       "more",
       {
         "score": 40,
         "count": 2,
         "sources": [
           "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "different",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "they",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "hacker_news"
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -107,25 +119,12 @@
       }
     ],
     [
-      "google",
-      {
-        "score": 40,
-        "count": 2,
-        "sources": [
-          "tech_crunch",
-          "dev_to"
-        ],
-        "related_keywords": [],
-        "related_topics": []
-      }
-    ],
-    [
-      "[video]",
+      "while",
       {
         "score": 30,
         "count": 3,
         "sources": [
-          "hacker_news"
+          "dev_to"
         ],
         "related_keywords": [],
         "related_topics": []
@@ -134,70 +133,46 @@
   ],
   "rising_trends": [
     {
-      "keyword": "your",
-      "score": 180,
-      "growth_rate": "+80.0%",
-      "is_new": false
-    },
-    {
-      "keyword": "made",
+      "keyword": "into",
       "score": 60,
-      "growth_rate": "+566.7%",
+      "growth_rate": "+400.0%",
       "is_new": false
     },
     {
-      "keyword": "than",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "agent",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "more",
-      "score": 40,
-      "growth_rate": "+566.7%",
+      "keyword": "2026",
+      "score": 60,
+      "growth_rate": "+400.0%",
       "is_new": false
     },
     {
-      "keyword": "different",
+      "keyword": "open",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
     },
     {
-      "keyword": "they",
+      "keyword": "before",
       "score": 40,
       "growth_rate": "NEW",
       "is_new": true
-    },
-    {
-      "keyword": "google",
-      "score": 40,
-      "growth_rate": "NEW",
-      "is_new": true
-    },
-    {
-      "keyword": "[video]",
-      "score": 30,
-      "growth_rate": "+233.3%",
-      "is_new": false
     },
     {
       "keyword": "while",
       "score": 30,
       "growth_rate": "+233.3%",
       "is_new": false
+    },
+    {
+      "keyword": "2027",
+      "score": 30,
+      "growth_rate": "+150.0%",
+      "is_new": false
     }
   ],
   "categories": {
-    "AI": 11,
-    "DevOps": 3,
-    "Web": 1
+    "AI": 10,
+    "DevOps": 4,
+    "Web": 2
   },
   "total_sources": 60
 }
